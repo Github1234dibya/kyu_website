@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — KYU — Know Your Unknown</title>
+    <meta name="description" content="Bridging brands, creators, and culture through the power of content and style.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar navbar--scrolled">
+        <div class="navbar__inner">
+            <a href="index.html" class="navbar__logo" aria-label="KYU Home">
+                <img src="assets/kyu_logo.jpg" alt="KYU — Know Your Unknown">
+            </a>
+
+            <nav class="navbar__desktop-nav" aria-label="Primary navigation">
+                <a href="index.html" class="navbar__link">Home</a>
+                <a href="services.html" class="navbar__link">Services</a>
+                <a href="about.html" class="navbar__link">About</a>
+                <a href="gallery.html" class="navbar__link">Gallery</a>
+                <a href="blog.html" class="navbar__link">Blog</a>
+                <a href="contact.html" class="navbar__cta">Get in Touch</a>
+            </nav>
+
+            <button class="navbar__hamburger" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Full-Screen Menu -->
+    <div class="mobile-menu" aria-hidden="true">
+        <button class="mobile-menu__close" aria-label="Close menu">✕</button>
+        <nav class="mobile-menu__nav">
+            <a href="index.html" class="mobile-menu__link">Home</a>
+            <a href="services.html" class="mobile-menu__link">Services</a>
+            <a href="about.html" class="mobile-menu__link">About</a>
+            <a href="gallery.html" class="mobile-menu__link">Gallery</a>
+            <a href="blog.html" class="mobile-menu__link">Blog</a>
+            <a href="contact.html" class="mobile-menu__link mobile-menu__link--cta">Get in Touch</a>
+        </nav>
+        <p class="mobile-menu__tagline">Know Your Unknown</p>
+    </div>
+
+    <main class="contact-page page-enter">
+      <div class="container" style="max-width: 1000px;">
+        
+        <div class="contact-hero">
+          <span class="section-label">Get in Touch</span>
+          <h1 class="page-title">Let's Build Something<br><em>Unknown</em> Together</h1>
+          <p class="contact-hero__text">
+            Whether you're a brand looking to collaborate, an influencer seeking representation, or a creative with a vision — we'd love to hear from you.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          
+          <div class="contact-info">
+            <div class="contact-info__block">
+              <h3>Inquiries</h3>
+              <p>hello@kyu.world</p>
+              <p>+1 (555) 019-9234</p>
+            </div>
+            <div class="contact-info__block">
+              <h3>Location</h3>
+              <p>Available Worldwide</p>
+              <p>HQ: Digital Native</p>
+            </div>
+            <div class="contact-info__block">
+              <h3>Social</h3>
+              <a href="https://www.instagram.com/kyu_know_your_unknown" target="_blank" rel="noreferrer">Instagram ↗</a>
+              <br><a href="#">LinkedIn ↗</a>
+            </div>
+          </div>
+
+          <div class="contact-form-wrapper">
+            <form class="contact-form" id="contactForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="firstName">First Name</label>
+                  <input type="text" id="firstName" required placeholder="Jane">
+                </div>
+                <div class="form-group">
+                  <label for="lastName">Last Name</label>
+                  <input type="text" id="lastName" required placeholder="Smith">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" required placeholder="jane@company.com">
+              </div>
+              <div class="form-group">
+                <label for="type">I am a</label>
+                <select id="type" required>
+                  <option value="">Select...</option>
+                  <option value="brand">Brand / Business</option>
+                  <option value="creator">Creator / Influencer</option>
+                  <option value="creative">Creative Professional</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Your Message</label>
+                <textarea id="message" required placeholder="Tell us about your project or idea..."></textarea>
+              </div>
+              <button 
+                type="submit" 
+                className="btn-primary" 
+                style="margin-top: 1rem; border: none; background: var(--dark);"
+                id="submitBtn"
+              >
+                Send Message
+              </button>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <a href="index.html" class="footer__logo">
+                        <img src="assets/kyu_logo.jpg" alt="KYU">
+                    </a>
+                    <p class="footer__tagline">
+                        Bridging brands, creators, and culture through the power of content and style.
+                    </p>
+                </div>
+
+                <div class="footer__col">
+                    <p class="footer__col-title">Services</p>
+                    <ul>
+                        <li><a href="services.html">Content Production</a></li>
+                        <li><a href="services.html">Brand Engagement</a></li>
+                        <li><a href="services.html">Influencer Marketing</a></li>
+                        <li><a href="services.html">Techlery & Styling</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <p class="footer__col-title">Company</p>
+                    <ul>
+                        <li><a href="about.html">About KYU</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Careers</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <p class="footer__col-title">Connect</p>
+                    <ul>
+                        <li><a href="https://www.instagram.com/kyu_know_your_unknown" target="_blank" rel="noreferrer">Instagram</a></li>
+                        <li><a href="contact.html">hello@kyu.world</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p class="footer__copy">© 2026 KYU — Know Your Unknown. All rights reserved.</p>
+                <div class="footer__social">
+                    <a href="https://www.instagram.com/kyu_know_your_unknown" target="_blank" rel="noreferrer">Instagram</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      // Form Handle Logic
+      const form = document.getElementById('contactForm');
+      const btn = document.getElementById('submitBtn');
+      if(form && btn) {
+          form.addEventListener('submit', (e) => {
+              e.preventDefault();
+              const originalText = btn.innerText;
+              btn.innerText = 'Sending...';
+              btn.disabled = true;
+              setTimeout(() => {
+                  btn.innerText = 'Message Sent ✓';
+                  btn.style.background = 'var(--taupe-dark)';
+                  form.reset();
+                  setTimeout(() => {
+                      btn.innerText = originalText;
+                      btn.disabled = false;
+                      btn.style.background = 'var(--dark)';
+                  }, 4000);
+              }, 1500);
+          });
+      }
+    </script>
+</body>
+</html>

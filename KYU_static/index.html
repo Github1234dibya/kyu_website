@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KYU — Know Your Unknown</title>
+    <meta name="description" content="Bridging brands, creators, and culture through the power of content and style.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Three.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js"></script>
+</head>
+<body>
+
+    <!-- Cinematic Veil -->
+    <div class="cinematic-veil">
+        <div class="cinematic-content">
+            <img src="assets/kyu_logo.jpg" alt="KYU" class="cinematic-logo">
+            <h2 class="cinematic-text">Know Your Unknown</h2>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="navbar__inner">
+            <a href="index.html" class="navbar__logo" aria-label="KYU Home">
+                <img src="assets/kyu_logo.jpg" alt="KYU — Know Your Unknown">
+            </a>
+
+            <nav class="navbar__desktop-nav" aria-label="Primary navigation">
+                <a href="index.html" class="navbar__link navbar__link--active">Home</a>
+                <a href="services.html" class="navbar__link">Services</a>
+                <a href="about.html" class="navbar__link">About</a>
+                <a href="gallery.html" class="navbar__link">Gallery</a>
+                <a href="blog.html" class="navbar__link">Blog</a>
+                <a href="contact.html" class="navbar__cta">Get in Touch</a>
+            </nav>
+
+            <button class="navbar__hamburger" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Full-Screen Menu -->
+    <div class="mobile-menu" aria-hidden="true">
+        <button class="mobile-menu__close" aria-label="Close menu">✕</button>
+        <nav class="mobile-menu__nav">
+            <a href="index.html" class="mobile-menu__link">Home</a>
+            <a href="services.html" class="mobile-menu__link">Services</a>
+            <a href="about.html" class="mobile-menu__link">About</a>
+            <a href="gallery.html" class="mobile-menu__link">Gallery</a>
+            <a href="blog.html" class="mobile-menu__link">Blog</a>
+            <a href="contact.html" class="mobile-menu__link mobile-menu__link--cta">Get in Touch</a>
+        </nav>
+        <p class="mobile-menu__tagline">Know Your Unknown</p>
+    </div>
+
+    <main class="home page-enter">
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero__three-canvas"></div>
+            <div class="hero__bg-accent" aria-hidden="true"></div>
+            <div class="container">
+                <div class="hero__inner">
+                    <div class="hero__content reveal">
+                        <p class="hero__eyebrow">
+                            <span class="hero__eyebrow-line"></span>
+                            Know Your Unknown
+                        </p>
+                        <h1 class="hero__title">
+                            <span class="hero__title-line">
+                                <span>Where <em>Brands</em></span>
+                            </span>
+                            <span class="hero__title-line">
+                                <span>Meet Their <em>Story</em></span>
+                            </span>
+                        </h1>
+                        <p class="hero__subtitle">
+                            We connect brands with the right voices, produce compelling content,
+                            and craft visual narratives that leave an impression — through fashion, film, and Techlery.
+                        </p>
+                        <div class="hero__actions">
+                            <a href="contact.html" class="btn-primary">Start a Project</a>
+                            <a href="services.html" class="btn-secondary">Explore Services</a>
+                        </div>
+                    </div>
+                    <div class="hero__visual reveal">
+                        <div class="hero__card hero-float">
+                            <div class="hero-card-3d">
+                                <div class="hero__card-accent"></div>
+                                <img src="assets/kyu_logo.jpg" alt="KYU — Know Your Unknown" class="hero__card-logo">
+                                <p class="hero__card-tag">Est. in the pursuit of the unknown</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MARQUEE -->
+        <div class="marquee-bar" aria-hidden="true">
+            <div class="marquee-track">
+                <span>Content Production</span><span class="marquee-dot">◆</span>
+                <span>Brand Engagement</span><span class="marquee-dot">◆</span>
+                <span>Influencer Marketing</span><span class="marquee-dot">◆</span>
+                <span>Styling & Fashion</span><span class="marquee-dot">◆</span>
+                <span>Techlery</span><span class="marquee-dot">◆</span>
+                <span>Visual Direction</span><span class="marquee-dot">◆</span>
+                <span>Campaign Production</span><span class="marquee-dot">◆</span>
+            </div>
+            <div class="marquee-track">
+                <span>Content Production</span><span class="marquee-dot">◆</span>
+                <span>Brand Engagement</span><span class="marquee-dot">◆</span>
+                <span>Influencer Marketing</span><span class="marquee-dot">◆</span>
+                <span>Styling & Fashion</span><span class="marquee-dot">◆</span>
+                <span>Techlery</span><span class="marquee-dot">◆</span>
+                <span>Visual Direction</span><span class="marquee-dot">◆</span>
+                <span>Campaign Production</span><span class="marquee-dot">◆</span>
+            </div>
+        </div>
+
+        <!-- SERVICES -->
+        <section class="home-services">
+            <div class="container">
+                <div class="home-services__header reveal">
+                    <span class="section-label">What We Do</span>
+                    <h2 class="home-services__title">
+                        Curating the <em>Art</em><br>of Modern Communication
+                    </h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="home-services__grid">
+                    <div class="svc-card reveal">
+                        <div class="svc-card__img-wrapper">
+                            <img src="assets/content_production.png" alt="Content Production" class="svc-card__img">
+                        </div>
+                        <span class="svc-card__num">01</span>
+                        <h3 class="svc-card__title">Content Production</h3>
+                        <div class="svc-card__rule"></div>
+                        <p class="svc-card__text">From ideation to final cut, we produce cinematic campaigns, editorial photography, and branded content that stands apart. Every frame is intentional.</p>
+                    </div>
+                    <div class="svc-card reveal">
+                        <div class="svc-card__img-wrapper">
+                            <img src="assets/brand_engagement.png" alt="Brand Engagement" class="svc-card__img">
+                        </div>
+                        <span class="svc-card__num">02</span>
+                        <h3 class="svc-card__title">Brand & Influencer Engagement</h3>
+                        <div class="svc-card__rule"></div>
+                        <p class="svc-card__text">We broker meaningful collaborations between brands and creators whose audiences trust them — converting attention into loyalty.</p>
+                    </div>
+                    <div class="svc-card reveal">
+                        <div class="svc-card__img-wrapper">
+                            <img src="assets/techlery_styling.png" alt="Techlery Styling" class="svc-card__img">
+                        </div>
+                        <span class="svc-card__num">03</span>
+                        <h3 class="svc-card__title">Styling, Fashion & Techlery</h3>
+                        <div class="svc-card__rule"></div>
+                        <p class="svc-card__text">The intersection of technology and adornment. Our Techlery expertise merges fashion, jewelry, and digital identity into visual worlds.</p>
+                    </div>
+                </div>
+                <div class="home-services__cta reveal">
+                    <a href="services.html" class="btn-outline">View All Services</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT STRIP -->
+        <section class="home-about">
+            <div class="container">
+                <div class="home-about__inner">
+                    <div class="home-about__visual reveal">
+                        <div class="home-about__quote-card">
+                            <p class="home-about__quote">"Uncover what the world hasn't seen yet."</p>
+                            <p class="home-about__quote-attr">— The KYU Philosophy</p>
+                        </div>
+                    </div>
+                    <div class="home-about__content reveal">
+                        <span class="section-label">Our Story</span>
+                        <h2 class="home-about__title">
+                            Built on the Belief That<br><em>Unknown</em> Things Deserve the Spotlight
+                        </h2>
+                        <div class="divider--left"></div>
+                        <p class="home-about__text">
+                            KYU was founded with a singular conviction: that the most compelling stories
+                            are the ones yet to be told. We exist at the crossroads of culture, content,
+                            and commerce — helping brands discover the voices that define their era.
+                        </p>
+                        <div class="home-about__stats">
+                            <div><p class="stat-num">50+</p><p class="stat-label">Brand Partners</p></div>
+                            <div><p class="stat-num">200+</p><p class="stat-label">Campaigns</p></div>
+                            <div><p class="stat-num">∞</p><p class="stat-label">Stories to Tell</p></div>
+                        </div>
+                        <a href="about.html" class="btn-secondary" style="margin-top: 2rem; display: inline-block;">Learn More About KYU</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- APPROACH STRIP -->
+        <section class="home-approach">
+            <div class="container">
+                <div class="home-approach__header reveal">
+                    <span class="section-label">How We Work</span>
+                    <h2 class="home-approach__title">Our <em>Four-Step</em> Process</h2>
+                </div>
+                <div class="home-approach__grid">
+                    <div class="approach-step reveal">
+                        <span class="approach-step__num">01</span>
+                        <h3 class="approach-step__title">Discovery & Strategy</h3>
+                        <p class="approach-step__text">We deeply understand your brand's voice, audience, and ambitions before mapping the creative direction.</p>
+                    </div>
+                    <div class="approach-step reveal">
+                        <span class="approach-step__num">02</span>
+                        <h3 class="approach-step__title">Curation & Matching</h3>
+                        <p class="approach-step__text">We curate collaborators — influencers, directors, stylists — who genuinely align with your brand values.</p>
+                    </div>
+                    <div class="approach-step reveal">
+                        <span class="approach-step__num">03</span>
+                        <h3 class="approach-step__title">Production & Execution</h3>
+                        <p class="approach-step__text">From pre-production to post-production polish, we handle every element with meticulous care.</p>
+                    </div>
+                    <div class="approach-step reveal">
+                        <span class="approach-step__num">04</span>
+                        <h3 class="approach-step__title">Amplification & Analysis</h3>
+                        <p class="approach-step__text">We support strategic distribution and provide clear analytics on reach, engagement, and campaign impact.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY PREVIEW -->
+        <section class="home-gallery">
+            <div class="container">
+                <div class="home-gallery__header reveal">
+                    <span class="section-label">Selected Works</span>
+                    <h2 class="home-gallery__title">Aesthetic in <em>Motion</em></h2>
+                </div>
+                <div class="home-gallery__grid">
+                    <div class="home-gallery__item reveal">
+                        <div class="home-gallery__img-wrapper">
+                            <img src="assets/brand_engagement.png" alt="Engagement Visuals">
+                        </div>
+                    </div>
+                    <div class="home-gallery__item reveal">
+                        <div class="home-gallery__img-wrapper">
+                            <img src="assets/techlery_styling.png" alt="Techlery Styling">
+                        </div>
+                    </div>
+                    <div class="home-gallery__item reveal">
+                        <div class="home-gallery__img-wrapper">
+                            <img src="assets/content_production.png" alt="Content Production Set">
+                        </div>
+                    </div>
+                </div>
+                <div class="home-gallery__cta reveal">
+                    <a href="gallery.html" class="btn-outline">View Full Gallery</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOG PREVIEW -->
+        <section class="home-blog">
+            <div class="container">
+                <div class="home-blog__header reveal">
+                    <span class="section-label">Journal</span>
+                    <h2 class="home-blog__title">Latest <em>Perspectives</em></h2>
+                </div>
+                <div class="home-blog__grid">
+                    <a href="blog-post.html?id=brand-storytelling-2025" class="blog-preview-card reveal">
+                        <div class="blog-preview-card__img"></div>
+                        <div class="blog-preview-card__body">
+                            <div class="blog-preview-card__meta">
+                                <span class="blog-preview-card__cat">Brand Strategy</span>
+                                <span class="blog-preview-card__date">Feb 28</span>
+                            </div>
+                            <h3 class="blog-preview-card__title">The New Rules of Brand Storytelling in the Creator Economy</h3>
+                            <p class="blog-preview-card__excerpt">In an era where audiences choose creators over corporations, the brands that win share authorship of their narrative.</p>
+                            <span class="blog-preview-card__read">Read Article →</span>
+                        </div>
+                    </a>
+                    <a href="blog-post.html?id=techlery-future-jewelry" class="blog-preview-card reveal">
+                        <div class="blog-preview-card__img"></div>
+                        <div class="blog-preview-card__body">
+                            <div class="blog-preview-card__meta">
+                                <span class="blog-preview-card__cat">Techlery</span>
+                                <span class="blog-preview-card__date">Feb 14</span>
+                            </div>
+                            <h3 class="blog-preview-card__title">Techlery: Where Jewelry Meets the Digital Identity</h3>
+                            <p class="blog-preview-card__excerpt">Forget wearables as a category. The next frontier is adornment that carries meaning both physically and digitally.</p>
+                            <span class="blog-preview-card__read">Read Article →</span>
+                        </div>
+                    </a>
+                    <a href="blog-post.html?id=influencer-marketing-beyond" class="blog-preview-card reveal">
+                        <div class="blog-preview-card__img"></div>
+                        <div class="blog-preview-card__body">
+                            <div class="blog-preview-card__meta">
+                                <span class="blog-preview-card__cat">Influencer Marketing</span>
+                                <span class="blog-preview-card__date">Jan 30</span>
+                            </div>
+                            <h3 class="blog-preview-card__title">Beyond Followers: Why Micro-Influence is Winning</h3>
+                            <p class="blog-preview-card__excerpt">The follower count arms race is over. Micro-creators with hyper-loyal niche communities are winning the attention war.</p>
+                            <span class="blog-preview-card__read">Read Article →</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="home-blog__cta reveal">
+                    <a href="blog.html" class="btn-outline">View All Articles</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA BAND -->
+        <section class="cta-band">
+            <div class="container">
+                <div class="cta-band__inner reveal">
+                    <div>
+                        <h2 class="cta-band__title">Ready to Build Something <em>Unknown</em>?</h2>
+                        <p class="cta-band__sub">Let's start with a conversation.</p>
+                    </div>
+                    <a href="contact.html" class="btn-primary" style="background: var(--ivory); color: var(--dark); border-color: var(--ivory);">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <a href="index.html" class="footer__logo">
+                        <img src="kyu_logo.jpg" alt="KYU">
+                    </a>
+                    <p class="footer__tagline">
+                        Bridging brands, creators, and culture through the power of content and style.
+                    </p>
+                </div>
+
+                <div class="footer__col">
+                    <p class="footer__col-title">Services</p>
+                    <ul>
+                        <li><a href="services.html">Content Production</a></li>
+                        <li><a href="services.html">Brand Engagement</a></li>
+                        <li><a href="services.html">Influencer Marketing</a></li>
+                        <li><a href="services.html">Techlery & Styling</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <p class="footer__col-title">Company</p>
+                    <ul>
+                        <li><a href="about.html">About KYU</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Careers</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <p class="footer__col-title">Connect</p>
+                    <ul>
+                        <li><a href="https://www.instagram.com/kyu_know_your_unknown" target="_blank" rel="noreferrer">Instagram</a></li>
+                        <li><a href="contact.html">hello@kyu.world</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p class="footer__copy">© 2026 KYU — Know Your Unknown. All rights reserved.</p>
+                <div class="footer__social">
+                    <a href="https://www.instagram.com/kyu_know_your_unknown" target="_blank" rel="noreferrer">Instagram</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
